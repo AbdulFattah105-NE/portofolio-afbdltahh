@@ -2,8 +2,8 @@
 
 Website portofolio interaktif dengan fitur **Mode Link Hub** untuk menampilkan karya redesign link hub & website.
 
-- 🌐 **Live Portofolio:** https://abdulfattah105-ne.github.io/portofolio-afbdltahh/
-- 🔗 **Live Link Hub:** https://abdulfattah105-ne.github.io/portofolio-afbdltahh/#hub
+- 🌐 **Live Portofolio:** https://portofolio-afbdltahh.vercel.app
+- 🔗 **Live Link Hub:** https://portofolio-afbdltahh.vercel.app/#hub
 
 ## Fitur Utama
 - **Dual Mode (Portofolio & Link Hub):** Beralih cepat lewat tombol navigasi, shortcut keyboard `H`, atau hash `#hub`.

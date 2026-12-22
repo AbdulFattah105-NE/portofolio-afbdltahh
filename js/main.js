@@ -31,7 +31,16 @@
   };
 
   // Daftar domain yang boleh di-embed di Live Preview iframe
-  const ALLOWED_PREVIEW_HOSTS = new Set(["abdulfattah105-ne.github.io"]);
+  const ALLOWED_PREVIEW_HOSTS = new Set([
+    "3-jurusan-politeknik-idn.vercel.app",
+    "hub-link-sum-info-pmb-idn.vercel.app",
+    "alwafa-web.vercel.app",
+    "sdit-menara-kuwait-web.vercel.app",
+    "sayabantucariinanda.vercel.app",
+    "redesign-politeknik-idn.vercel.app",
+    "bus-mantab-game.vercel.app",
+    "trkj-101-fundamental.vercel.app",
+  ]);
   const safePreviewUrl = (u) => {
     try {
       const x = new URL(String(u));
